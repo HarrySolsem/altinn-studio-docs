@@ -7,11 +7,11 @@ weight: 1
 ---
 
 {{% notice info %}}
-**TL;DR:** Under følger en beskrivelse av det fiktivet caset vi skal bruke i dette kurset - en tjenete Sogndal kommune
+**TL;DR:** Under følger en beskrivelse av det fiktivet caset vi skal bruke i dette kurset - en tjeneste Sogndal kommune
 kan bruke for å kartlegge informasjon om tilflyttere til kommunen. 
 <br/>
 <br/>
-Les gjerne gjennom beskrivelsen under for å danne en oversikt over kravene. For hver modul vil vi også gjenta kravene som er relevante for modulen, slik at det skal være
+Les gjerne gjennom beskrivelsen under for å danne deg en oversikt over kravene. For hver modul vil vi også gjenta kravene som er relevante for modulen, slik at det skal være
 enkelt å vite hva målet er i hver modul.
 {{% /notice %}}
 
